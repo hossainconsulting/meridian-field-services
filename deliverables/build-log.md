@@ -7,3 +7,4 @@ artefact that survives the project and the one an auditor or a successor reads.
 |---|---|---|---|---|
 | 2026-12-18 | Contact (data) | Synthetic record | Created Test Contact 001 on TEST - Alexandria Household 001 | Pilot record chain, step 2 (see evidence/2026-12-18/pilot-contact) |
 | 2026-12-18 | Asset (data) | Synthetic record | Created TEST - Hot Water System 001 on the household account and contact | Pilot record chain, step 3 (see evidence/2026-12-18/pilot-asset) |
+| 2026-12-18 | Work Order + Service Appointment (data) | Synthetic record | Created Work Order 00000001 and SA-0001 (Scheduled 19/12 9-10 am) | Pilot record chain, steps 4-5 (see evidence/2026-12-18/pilot-work-order-appointment) |
