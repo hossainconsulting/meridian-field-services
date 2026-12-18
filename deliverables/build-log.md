@@ -5,4 +5,4 @@ artefact that survives the project and the one an auditor or a successor reads.
 
 | Date | Component | Type | Change | Why / requirement |
 |---|---|---|---|---|
-| | | | | |
+| 2026-12-18 | Contact (data) | Synthetic record | Created Test Contact 001 on TEST - Alexandria Household 001 | Pilot record chain, step 2 (see evidence/2026-12-18/pilot-contact) |
