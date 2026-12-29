@@ -28,9 +28,7 @@ verification records for the work actually completed.
 
 ## Progress
 
-**Status:** The project scope is defined, but the build log currently
-contains no completed entries. The scope above describes intended work;
-completion is not established by this README.
+**Status:** Pilot record-chain execution is in progress (`deliverables/build-log.md` records completed synthetic steps from 18–29 December 2026: Household Account, Contact, Hot Water System chain (`Work Order 00000001` `Closed`, `SA-0001` `Completed`), and the residential split-system AC inspection chain with 5 completed `WorkOrderLineItem` checks (`ACCEPTANCE: PASS`)). The broader 18-phase implementation scope remains planned work; completion is established only by dated evidence records.
 
 
 Build log lives in `deliverables/build-log.md` — every change with its date,
