@@ -25,6 +25,20 @@ python3 scripts/pilot/hvac_inspection_path.py rollback
 ```
 Deletes only the new split-system records in reverse order, leaving the Hot Water System chain intact.
 
-## Status
-- Script prepared and `py_compile` verified; **not yet executed in `meridian`**.
-- No Org IDs, Setup URLs, usernames, tokens or real customer details included.
+## Org snapshot verified (29/12/2026, Company Information)
+- Developer Edition (`CAN96`), `en_AU`, `Australia/Sydney` (AEDT), `AUD` (multi-currency off), Fiscal Year July.
+- Data space: **366 KB (7%)** · File space: **17 KB (0%)** · API requests (24h): **33 / 15,000**.
+- Salesforce licences: **2 / 4 used (2 remaining)** · Analytics Cloud Integration User: **2 / 2** · Chatter Free: **1 / 5,000**.
+
+## Execution result (29/12/2026, `salesforce-dev`)
+Ran `python3 scripts/pilot/hvac_inspection_path.py run`:
+- **`acceptancePassed`: `true`** · **`ACCEPTANCE: PASS`**
+- All **5 `WorkOrderLineItem` checks** (`00000001`–`00000005`) created and transitioned to `Completed` with neutral synthetic findings:
+  1. `CHECK 1 - Confirm equipment details match the asset record` (`Completed`)
+  2. `CHECK 2 - Visual condition of indoor unit` (`Completed`)
+  3. `CHECK 3 - Filter condition and cleaning within simulated scope` (`Completed`)
+  4. `CHECK 4 - Basic operational check` (`Completed`)
+  5. `CHECK 5 - Record findings and items needing approval` (`Completed`)
+- Top-level JSON fields (`workOrderNumber`, `serviceAppointments`, exact timestamps) scrolled above the terminal screenshot; they are saved locally on `salesforce-dev` at `evidence/2026-12-29/pilot-hvac-inspection-path/acceptance.json` (not invented here).
+- Existing Hot Water System chain (`Work Order 00000001` / `SA-0001`) left untouched.
+- No Org IDs, Setup URLs, usernames, tokens or raw screenshots included.
